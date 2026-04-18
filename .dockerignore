@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Version control
+.git/
+.gitignore
+
+# Data files (large - not needed in image)
+data/
+*.parquet
+*.csv
+# Re-include the lookup table required at inference time
+!data/raw/taxi_zone_lookup.csv
+
+# MLflow experiment tracking
+mlruns/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Documentation
+*.md
+docs/
+
+# Tests
+tests/
+test_*.py
+pytest.ini
+.pytest_cache/
+
+# IDE / editor config
+.vscode/
+.idea/
+*.code-workspace
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+env/
